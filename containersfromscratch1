@@ -10,7 +10,7 @@ package main
 //cgroup
 
 func  main() {
-      switch es.args[1] {
+      switch os.args[1] {
       case "run":
           run()
       case "child":
