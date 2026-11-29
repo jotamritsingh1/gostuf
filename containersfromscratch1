@@ -1,9 +1,11 @@
 package main
 // docker run image <cmd> <params>
 // go run main.go run   
-//hostname container
-//ls -l /proc/self/exe
+// hostname container
+// ls -l /proc/self/exe
 // ps -C sleep
+// cd /sys/fs/cgroup/memory
+// 
 
 func  main() {
       switch es.args[1] {
