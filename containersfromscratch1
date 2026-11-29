@@ -6,6 +6,9 @@ package main
 // ps -C sleep
 // cd /sys/fs/cgroup/memory
 
+//cat docker/pids.max
+//cgroup
+
 func  main() {
       switch es.args[1] {
       case "run":
