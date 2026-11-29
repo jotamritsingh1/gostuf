@@ -5,7 +5,7 @@ package main
 // ls -l /proc/self/exe
 // ps -C sleep
 // cd /sys/fs/cgroup/memory
-// 
+
 
 func  main() {
       switch es.args[1] {
